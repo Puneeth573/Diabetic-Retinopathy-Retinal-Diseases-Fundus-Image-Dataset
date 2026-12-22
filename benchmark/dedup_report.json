@@ -1,0 +1,38 @@
+{
+ "found": 22453,
+ "per_class_found": {
+  "Dry AMD": 1360,
+  "Wet AMD": 587,
+  "Mild DR": 2441,
+  "Moderate DR": 5368,
+  "Severe DR": 1918,
+  "Proliferate DR": 1504,
+  "Cataract": 1505,
+  "Hypertensive Retinopathy": 1344,
+  "Pathological Myopia": 1265,
+  "Glaucoma": 1878,
+  "Normal Fundus": 3061,
+  "Advanced PDR": 114,
+  "Very Severe NPDR": 108
+ },
+ "dropped": {
+  "duplicates": 17,
+  "label_conflicts": 0
+ },
+ "kept": 22436,
+ "per_class": {
+  "Dry AMD": 1360,
+  "Wet AMD": 587,
+  "Mild DR": 2441,
+  "Moderate DR": 5358,
+  "Severe DR": 1913,
+  "Proliferate DR": 1504,
+  "Cataract": 1505,
+  "Hypertensive Retinopathy": 1344,
+  "Pathological Myopia": 1265,
+  "Glaucoma": 1878,
+  "Normal Fundus": 3059,
+  "Advanced PDR": 114,
+  "Very Severe NPDR": 108
+ }
+}
